@@ -10,11 +10,18 @@ An eight-day IELTS plan and practice site for two learners. It is a static page 
 
 ## Marking on the page, through your own computer
 
-Needs Linux with Python 3, and Claude Code installed and signed in.
+Needs Python 3, and Claude Code installed and signed in. On Linux:
 
 ```bash
 git clone https://github.com/amazingashis/ielts-practice
 bash ielts-practice/helper/install.sh
+```
+
+On Windows, with Python and Claude Code installed, run this in PowerShell and keep the window open:
+
+```powershell
+irm https://amazingashis.github.io/ielts-practice/helper/helper.py -OutFile "$HOME\ielts-helper.py"
+py "$HOME\ielts-helper.py"
 ```
 
 Open the site in a browser on the same computer, type the code that the installer prints, and press Connect Claude.

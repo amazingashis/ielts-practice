@@ -38,7 +38,7 @@ def code():
 
 
 def claude_path():
-    local = Path.home() / ".local/bin/claude"
+    local = Path.home() / ".local/bin" / ("claude.exe" if os.name == "nt" else "claude")
     return os.environ.get("CLAUDE_BIN") or shutil.which("claude") or (str(local) if local.exists() else None)
 
 
@@ -48,7 +48,7 @@ def ask(prompt):
         r = subprocess.run(
             [claude_path(), "-p", "--output-format", "json", "--tools", "", "--restricted", "--safe-mode",
              "--strict-mcp-config", "--no-session-persistence", "--system-prompt", SYSTEM],
-            input=prompt, capture_output=True, text=True, timeout=240, cwd=empty)
+            input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=240, cwd=empty)
     try:
         out = json.loads(r.stdout)
     except ValueError:
@@ -119,7 +119,7 @@ class Handler(BaseHTTPRequestHandler):
         if not claude_path():
             return self.reply(503, {"error": "no_claude"})
         with one_at_a_time:
-            today = time.strftime("%F")
+            today = time.strftime("%Y-%m-%d")
             if used["day"] != today:
                 used.update(day=today, count=0)
             if used["count"] >= DAILY_LIMIT:
@@ -136,7 +136,7 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(200, {"text": text})
 
     def log_message(self, fmt, *args):
-        print(time.strftime("%F %T"), fmt % args, file=sys.stderr, flush=True)
+        print(time.strftime("%Y-%m-%d %H:%M:%S"), fmt % args, file=sys.stderr, flush=True)
 
 
 if __name__ == "__main__":
@@ -145,4 +145,8 @@ if __name__ == "__main__":
     else:
         code()
         print(f"IELTS helper on http://127.0.0.1:{PORT} for {SITE}", flush=True)
+        if sys.stdout.isatty():
+            print(f"Code for the site: {code()}\nKeep this window open while you practise.", flush=True)
+            if not claude_path():
+                print("Claude Code was not found. Install it, run claude once to sign in, then start this again.", flush=True)
         ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
