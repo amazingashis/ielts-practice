@@ -23,7 +23,7 @@ input,select,textarea{font-size:16px;min-height:44px;padding:8px 10px;border:1.5
 </head>
 <body>
 <style>
-header{background:var(--red);color:#fff}#link{padding:12px max(5vw,16px);background:var(--soft);border-top:1px solid var(--line)}#link p{margin:0 0 8px;font-size:15px}#link input{width:210px}
+header{background:var(--red);color:#fff}#link{padding:12px max(5vw,16px);background:var(--soft);border-top:1px solid var(--line)}#link p{margin:0 0 8px;font-size:15px}#link input{width:210px}.cta{display:inline-block;padding:10px 18px;border-radius:6px;background:var(--act);color:var(--on);font-weight:700;text-decoration:none}#link summary{cursor:pointer;min-height:32px;margin-top:8px;font-size:15px}
 header .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:end;margin-bottom:22px}
 header label{display:block;font-size:15px}header input,header select{background:#fff;color:#241418;border-color:#fff;color-scheme:light}
 #people{margin-bottom:20px;gap:8px}#people button{border-color:#fff;color:#fff;font-weight:400}#people button[aria-pressed=true]{background:#fff;color:#7d1024;font-weight:700}#people input{width:150px}#people .q0{border-color:transparent;text-decoration:underline}
@@ -175,14 +175,14 @@ async function helper(path,body){let x;
 const viaHelper=async p=>({text:(await helper('/ask',{prompt:p})).text});
 viaHelper.json=async p=>{const t=(await viaHelper(p)).text;try{return JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1))}catch(e){throw{code:'bad_answer'}}};
 function linkBox(note){const on=!!ai;$('link').hidden=false;
- $('link').innerHTML=on?'<div class="row"><span>Connected to Claude on this laptop.</span><button data-link="off">Disconnect</button></div>':`<p>${esc(note||'Using the laptop that runs the Claude helper? Connect it to get marks here, without posting your answer publicly.')}</p><form id="linkForm" class="row"><label for="helperCode">Helper code</label><input id="helperCode" type="password" autocomplete="off" value="${esc(code)}"><button class="go">Connect Claude</button></form>`}
+ $('link').innerHTML=on?'<div class="row"><span>Connected to Claude through the helper.</span><button data-link="off">Disconnect</button></div>':`<div class="row"><a class="cta" href="https://claude.ai/artifact/B4NmWBhfRMTzvPLvW9wA2x">Continue with Claude</a><span>Sign in to Claude and get marks on any device. No code needed.</span></div><details ${note?'open':''}><summary>Use the helper on this computer instead</summary><p style="margin-top:8px">${esc(note||'This only works on the computer where the helper is running.')}</p><form id="linkForm" class="row"><label for="helperCode">Helper code</label><input id="helperCode" type="password" autocomplete="off" value="${esc(code)}"><button>Connect helper</button></form></details>`}
 async function link(){try{const h=await helper('/health');if(!h.claude)throw{code:'no_claude'};ai=viaHelper;try{localStorage.setItem(CODE,code)}catch(e){}linkBox();const b=$('planGo');if(b)b.hidden=false;if(location.hash=='#results')draw()}
  catch(e){ai=null;linkBox(why(e))}}
 async function github(){say('Drafts are saved in this browser.');
  const get=async f=>{const x=await fetch(f+'?t='+Date.now());if(!x.ok)throw x.status;return x.json()};
  linkBox();
  if(code){let p='granted';try{p=(await navigator.permissions.query({name:'loopback-network'})).state}catch(e){try{p=(await navigator.permissions.query({name:'local-network-access'})).state}catch(e){}}
-  if(p=='granted')link();else linkBox('Press Connect Claude to use the helper on this laptop.')}
+  if(p=='granted')link();else linkBox('Press Connect helper to use the helper on this computer.')}
  try{ghKeys=await get('keys.json')}catch(e){say('The answer keys did not load, so scores are unavailable. Refresh to try again.')}
  try{Object.assign(D.feedback,await get('feedback.json'));if(!cur)draw()}catch(e){}}
 document.addEventListener('submit',e=>{if(e.target.id!='linkForm')return;e.preventDefault();code=$('helperCode').value.trim();const b=e.target.querySelector('button');b.disabled=true;b.textContent='Connecting';link()});
@@ -235,7 +235,7 @@ function clean(o,s){const full=['Writing','Speaking'].includes(EX[s.exercise].ki
  if(o.rewrite)f.rewrite=str(o.rewrite,4000);
  if(full){const b=num(o.band);if(b!=null)f.band=b;const c={};Object.entries(o.criteria||{}).slice(0,5).forEach(([k,v])=>{const n=num(v);if(n!=null)c[k.slice(0,60)]=n});f.criteria=c}
  return f}
-const why=e=>({not_granted:'Claude was not allowed to run on this page. You can still ask for marks in the chat.',rate_limited:'You have reached a usage limit for now. Try again later.',helper_off:'The Claude helper did not answer. Check that it is running on this laptop, and that the browser is allowed to connect to it.',wrong_code:'That code is not right. Run "python3 helper.py code" on the laptop to see it.',no_claude:'Claude Code was not found on this laptop.',signed_out:'Claude Code is signed out on this laptop. Run "claude" in a terminal and sign in.'}[e?.code]||'Claude could not mark this. Your answer is saved, so please try again.');
+const why=e=>({not_granted:'Claude was not allowed to run on this page. You can still ask for marks in the chat.',rate_limited:'You have reached a usage limit for now. Try again later.',helper_off:'No helper is running on this computer. Press Continue with Claude instead, which works on any device.',wrong_code:'That code is not right. Run "python3 helper.py code" on the laptop to see it.',no_claude:'Claude Code was not found on this laptop.',signed_out:'Claude Code is signed out on this laptop. Run "claude" in a terminal and sign in.'}[e?.code]||'Claude could not mark this. Your answer is saved, so please try again.');
 async function mark(id){const s=D.submissions[id];if(!ai||!s||busy.has(id))return;busy.add(id);buttons();let note='';
  try{const f=clean(await ai.json(await prompt(s),{cache:false}),s);await save('feedback',id,f)}catch(e){note=why(e)}
  busy.delete(id);buttons();
