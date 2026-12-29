@@ -466,5 +466,220 @@
     "why": "'Same' would need 'the' and two equal figures."
    }
   ]
+ },
+ "r3": {
+  "answers": [
+   {
+    "accept": [
+     "B"
+    ],
+    "why": "The person scraping rust stands for work that is seldom remembered."
+   },
+   {
+    "accept": [
+     "C"
+    ],
+    "why": "The damage 'will probably fall within somebody else's term of office'."
+   },
+   {
+    "accept": [
+     "B"
+    ],
+    "why": "It is 'so dull' that it discourages inquiry. 'Almost seems' shows the writer does not claim real deception, so D goes too far."
+   },
+   {
+    "accept": [
+     "A"
+    ],
+    "why": "The boiler is one of the things that 'ought not to be kept going'."
+   },
+   {
+    "accept": [
+     "NO"
+    ],
+    "why": "The writer calls it a decision, not an accident."
+   },
+   {
+    "accept": [
+     "YES"
+    ],
+    "why": "The costly pump may prove cheaper over thirty years."
+   },
+   {
+    "accept": [
+     "NO"
+    ],
+    "why": "In some cases the safety defence 'is sound'."
+   },
+   {
+    "accept": [
+     "NOT GIVEN"
+    ],
+    "why": "Farm machinery is mentioned, but not who repairs it."
+   },
+   {
+    "accept": [
+     "YES"
+    ],
+    "why": "The rules cover 'a short list of household goods'."
+   },
+   {
+    "accept": [
+     "knowledge"
+    ],
+    "why": "Paragraph E: a kind of knowledge that rarely reaches the designers."
+   },
+   {
+    "accept": [
+     "channel"
+    ],
+    "why": "Paragraph E: 'there is no channel'."
+   },
+   {
+    "accept": [
+     "prototype"
+    ],
+    "why": "Paragraph E: inviting repair staff to comment on a prototype."
+   },
+   {
+    "accept": [
+     "numerous"
+    ],
+    "why": "Paragraph E: modest, numerous and cheap."
+   }
+  ]
+ },
+ "l3": {
+  "answers": [
+   {
+    "accept": [
+     "25",
+     "twenty-five",
+     "twenty five"
+    ],
+    "why": "The first stripping comes at about twenty-five years."
+   },
+   {
+    "accept": [
+     "9",
+     "nine"
+    ],
+    "why": "The law requires a nine-year gap."
+   },
+   {
+    "accept": [
+     "axe",
+     "ax"
+    ],
+    "why": "The work is done by hand with an axe."
+   },
+   {
+    "accept": [
+     "year"
+    ],
+    "why": "The last digit of the year shows when the tree was last stripped."
+   },
+   {
+    "accept": [
+     "gas"
+    ],
+    "why": "Each closed cell is filled with gas."
+   },
+   {
+    "accept": [
+     "insulation"
+    ],
+    "why": "It is slow to burn, so it insulates houses and spacecraft."
+   },
+   {
+    "accept": [
+     "taste"
+    ],
+    "why": "Saving money is what people often claim, but taste was the main complaint."
+   },
+   {
+    "accept": [
+     "fire",
+     "fires"
+    ],
+    "why": "Unmanaged land fills with dry undergrowth."
+   },
+   {
+    "accept": [
+     "A"
+    ],
+    "why": "It takes years to learn to cut to the right depth."
+   },
+   {
+    "accept": [
+     "B"
+    ],
+    "why": "The forests survive because they earn money."
+   }
+  ]
+ },
+ "d4": {
+  "answers": [
+   {
+    "accept": [
+     "detrimental"
+    ],
+    "why": "A precise, formal adjective before a noun."
+   },
+   {
+    "accept": [
+     "raises"
+    ],
+    "why": "You raise a question. 'Rise' takes no object."
+   },
+   {
+    "accept": [
+     "strike"
+    ],
+    "why": "The fixed phrase is 'strike a balance'."
+   },
+   {
+    "accept": [
+     "is solar power"
+    ],
+    "why": "After 'Not only' at the start, the verb comes before the subject."
+   },
+   {
+    "accept": [
+     "Had"
+    ],
+    "why": "'Had the tax been' is a formal way to say 'If the tax had been'."
+   },
+   {
+    "accept": [
+     "unlikely"
+    ],
+    "why": "'Unlikely to' plus a verb. 'Improbable' does not take this pattern."
+   },
+   {
+    "accept": [
+     "that"
+    ],
+    "why": "'It is ... that' puts the focus on the cost."
+   },
+   {
+    "accept": [
+     "whose"
+    ],
+    "why": "'Whose' shows possession: the children's parents."
+   },
+   {
+    "accept": [
+     "widened"
+    ],
+    "why": "A gap widens or narrows."
+   },
+   {
+    "accept": [
+     "to support"
+    ],
+    "why": "'Evidence to support' is followed directly by the claim."
+   }
+  ]
  }
 }
