@@ -1,0 +1,470 @@
+{
+ "r1": {
+  "answers": [
+   {
+    "accept": [
+     "FALSE"
+    ],
+    "why": "It once held index cards and was later reused."
+   },
+   {
+    "accept": [
+     "FALSE"
+    ],
+    "why": "Packets are free of charge."
+   },
+   {
+    "accept": [
+     "TRUE"
+    ],
+    "why": "The collection has grown every year except one, and that year was 2018."
+   },
+   {
+    "accept": [
+     "NOT GIVEN"
+    ],
+    "why": "She was a teacher, but her subject is never mentioned."
+   },
+   {
+    "accept": [
+     "TRUE"
+    ],
+    "why": "It flowers almost two weeks earlier."
+   },
+   {
+    "accept": [
+     "long journeys"
+    ],
+    "why": "Paragraph C: varieties that ripen together and survive long journeys."
+   },
+   {
+    "accept": [
+     "squash"
+    ],
+    "why": "Paragraph D names squash as a plant that crosses easily."
+   },
+   {
+    "accept": [
+     "damp paper"
+    ],
+    "why": "Paragraph D: ten seeds are germinated on damp paper."
+   },
+   {
+    "accept": [
+     "B"
+    ],
+    "why": "Finding volunteers worries her more than finding seed."
+   },
+   {
+    "accept": [
+     "C"
+    ],
+    "why": "The two are not rivals: one keeps seed unchanged, the other lets it adapt."
+   }
+  ]
+ },
+ "r2": {
+  "answers": [
+   {
+    "accept": [
+     "iii"
+    ],
+    "why": "Paragraph A explains why satellite navigation became so popular."
+   },
+   {
+    "accept": [
+     "vi"
+    ],
+    "why": "Paragraph B is about the mental skills lost when we only obey directions."
+   },
+   {
+    "accept": [
+     "ii"
+    ],
+    "why": "Paragraph C says every mapmaker decides what to leave out."
+   },
+   {
+    "accept": [
+     "v"
+    ],
+    "why": "Paragraph D describes a map-drawing activity for schools."
+   },
+   {
+    "accept": [
+     "i"
+    ],
+    "why": "Paragraph E suggests studying a map first and using the phone afterwards."
+   },
+   {
+    "accept": [
+     "YES"
+    ],
+    "why": "Paragraph A: it opened up unfamiliar places to nervous travellers."
+   },
+   {
+    "accept": [
+     "NO"
+    ],
+    "why": "Paragraph C: digital maps have not ended the habit of leaving things out."
+   },
+   {
+    "accept": [
+     "NO"
+    ],
+    "why": "Paragraph D: the writer does not suggest forbidding phones."
+   },
+   {
+    "accept": [
+     "NOT GIVEN"
+    ],
+    "why": "Exam results are never mentioned."
+   },
+   {
+    "accept": [
+     "passengers"
+    ],
+    "why": "Final sentence of the passage."
+   }
+  ]
+ },
+ "l1": {
+  "answers": [
+   {
+    "accept": [
+     "Marsden"
+    ],
+    "why": "He spells it: M, A, R, S, D, E, N."
+   },
+   {
+    "accept": [
+     "84",
+     "eighty four",
+     "eighty-four"
+    ],
+    "why": "He says 48 first, then corrects it."
+   },
+   {
+    "accept": [
+     "improver",
+     "improvers"
+    ],
+    "why": "He asks about beginners, but is advised to join the improver level."
+   },
+   {
+    "accept": [
+     "Thursday",
+     "Thursdays"
+    ],
+    "why": "He works late on Tuesdays."
+   },
+   {
+    "accept": [
+     "14 January",
+     "14th January",
+     "January 14",
+     "January 14th",
+     "14th of January",
+     "14 Jan",
+     "14/1",
+     "14/01"
+    ],
+    "why": "The 5th of November was the previous course."
+   },
+   {
+    "accept": [
+     "48",
+     "48 pounds"
+    ],
+    "why": "He is a student nurse, so he pays the student price."
+   },
+   {
+    "accept": [
+     "student card",
+     "his student card"
+    ],
+    "why": "Without it he would be charged the full price."
+   },
+   {
+    "accept": [
+     "cap",
+     "swimming cap",
+     "swim cap"
+    ],
+    "why": "Goggles can be borrowed, but caps cannot."
+   },
+   {
+    "accept": [
+     "asthma",
+     "mild asthma"
+    ],
+    "why": "Check the spelling: the 'th' is hard to hear."
+   },
+   {
+    "accept": [
+     "library"
+    ],
+    "why": "The centre's own car park is closed until March."
+   }
+  ]
+ },
+ "l2": {
+  "answers": [
+   {
+    "accept": [
+     "nine",
+     "9"
+    ],
+    "why": "They began with two and now have nine."
+   },
+   {
+    "accept": [
+     "warmth"
+    ],
+    "why": "Safety is what people wrongly assume."
+   },
+   {
+    "accept": [
+     "wind",
+     "winds"
+    ],
+    "why": "One hive was blown over."
+   },
+   {
+    "accept": [
+     "fence"
+    ],
+    "why": "They put up a low wooden fence."
+   },
+   {
+    "accept": [
+     "trees",
+     "tree"
+    ],
+    "why": "They had expected garden flowers."
+   },
+   {
+    "accept": [
+     "harbour",
+     "harbor"
+    ],
+    "why": "They had predicted the motorway."
+   },
+   {
+    "accept": [
+     "C"
+    ],
+    "why": "There is room and money, but too many hives take food from wild bees."
+   },
+   {
+    "accept": [
+     "A"
+    ],
+    "why": "The money goes on nesting boxes for wild species."
+   },
+   {
+    "accept": [
+     "workshop"
+    ],
+    "why": "The poster wrongly says the roof."
+   },
+   {
+    "accept": [
+     "boots"
+    ],
+    "why": "The suit is provided, but boots are not."
+   }
+  ]
+ },
+ "d1": {
+  "answers": [
+   {
+    "accept": [
+     "has"
+    ],
+    "why": "'The number of' takes a singular verb. 'A number of' takes a plural one."
+   },
+   {
+    "accept": [
+     "The"
+    ],
+    "why": "Use 'the' for the government of a country in general."
+   },
+   {
+    "accept": [
+     "students"
+    ],
+    "why": "'Many' is followed by a plural noun."
+   },
+   {
+    "accept": [
+     "would be"
+    ],
+    "why": "Second conditional: if + past, then would."
+   },
+   {
+    "accept": [
+     "more"
+    ],
+    "why": "'Time' is uncountable here, so 'many' and 'a few' do not fit."
+   },
+   {
+    "accept": [
+     "stood"
+    ],
+    "why": "2005 is a finished time, so use the past simple."
+   },
+   {
+    "accept": [
+     "money"
+    ],
+    "why": "'Discuss' has no preposition: discuss something."
+   },
+   {
+    "accept": [
+     "information"
+    ],
+    "why": "'Information' is uncountable: no 'an' and no plural -s."
+   },
+   {
+    "accept": [
+     "feel"
+    ],
+    "why": "The subject is 'people', which is plural."
+   },
+   {
+    "accept": [
+     "because"
+    ],
+    "why": "'Because' is followed by a subject and verb. 'Because of' and 'due to' take a noun."
+   }
+  ]
+ },
+ "d2": {
+  "answers": [
+   {
+    "accept": [
+     "However"
+    ],
+    "why": "'However' can start a new sentence with a comma after it. 'Although' must join two clauses."
+   },
+   {
+    "accept": [
+     "Despite"
+    ],
+    "why": "'Despite' is followed by a noun phrase."
+   },
+   {
+    "accept": [
+     "Although"
+    ],
+    "why": "'Although' is followed by a subject and verb."
+   },
+   {
+    "accept": [
+     "As a result"
+    ],
+    "why": "The second sentence is the effect of the first."
+   },
+   {
+    "accept": [
+     "take"
+    ],
+    "why": "The usual phrase is 'take measures'."
+   },
+   {
+    "accept": [
+     "effect"
+    ],
+    "why": "'Effect' is the noun. 'Affect' is usually the verb."
+   },
+   {
+    "accept": [
+     "addressed"
+    ],
+    "why": "You address a problem, with no preposition."
+   },
+   {
+    "accept": [
+     "For example"
+    ],
+    "why": "'Such as' cannot start a full sentence."
+   },
+   {
+    "accept": [
+     "A large number of"
+    ],
+    "why": "The other two are too informal for an essay."
+   },
+   {
+    "accept": [
+     "Compared with"
+    ],
+    "why": "The fixed phrase is 'compared with'."
+   }
+  ]
+ },
+ "d3": {
+  "answers": [
+   {
+    "accept": [
+     "from"
+    ],
+    "why": "A change goes from one figure to another."
+   },
+   {
+    "accept": [
+     "of"
+    ],
+    "why": "Say 'an increase of 14 points'."
+   },
+   {
+    "accept": [
+     "as high as"
+    ],
+    "why": "The pattern is 'five times as high as'."
+   },
+   {
+    "accept": [
+     "quadrupled"
+    ],
+    "why": "Four times five is 20, so 19 is nearly four times the starting figure."
+   },
+   {
+    "accept": [
+     "slight fall"
+    ],
+    "why": "'A' needs a noun phrase: adjective plus noun. Four points is not dramatic."
+   },
+   {
+    "accept": [
+     "Overall"
+    ],
+    "why": "'Overall' introduces the main trends."
+   },
+   {
+    "accept": [
+     "for"
+    ],
+    "why": "The fixed phrase is 'account for'."
+   },
+   {
+    "accept": [
+     "the main trends"
+    ],
+    "why": "Details go in later paragraphs, and Task 1 never asks for your opinion."
+   },
+   {
+    "accept": [
+     "the most"
+    ],
+    "why": "Use the superlative to compare more than two items."
+   },
+   {
+    "accept": [
+     "similar"
+    ],
+    "why": "'Same' would need 'the' and two equal figures."
+   }
+  ]
+ }
+}
