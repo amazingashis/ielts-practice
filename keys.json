@@ -681,5 +681,133 @@
     "why": "'Evidence to support' is followed directly by the claim."
    }
   ]
+ },
+ "d5": {
+  "answers": [
+   {
+    "accept": [
+     "narrowed"
+    ],
+    "why": "A lead or a gap narrows or widens."
+   },
+   {
+    "accept": [
+     "levelled off"
+    ],
+    "why": "'Level off' means stop changing after a rise or fall."
+   },
+   {
+    "accept": [
+     "tripled"
+    ],
+    "why": "Having + past participle."
+   },
+   {
+    "accept": [
+     "accounted"
+    ],
+    "why": "'Account for' takes 'for'. 'Represent' does not."
+   },
+   {
+    "accept": [
+     "expense"
+    ],
+    "why": "The fixed phrase is 'at the expense of'."
+   },
+   {
+    "accept": [
+     "being"
+    ],
+    "why": "'The exception being' adds a detail without a new sentence."
+   },
+   {
+    "accept": [
+     "way"
+    ],
+    "why": "'Give way to' means be replaced by."
+   },
+   {
+    "accept": [
+     "point"
+    ],
+    "why": "The fixed phrase is 'at which point'."
+   },
+   {
+    "accept": [
+     "reverse"
+    ],
+    "why": "'The reverse is true of' introduces the opposite pattern."
+   },
+   {
+    "accept": [
+     "by"
+    ],
+    "why": "'By' gives the change. 'To' gives the final figure."
+   }
+  ]
+ },
+ "d6": {
+  "answers": [
+   {
+    "accept": [
+     "chiefly"
+    ],
+    "why": "'Rest chiefly on' means depend mainly on."
+   },
+   {
+    "accept": [
+     "rise"
+    ],
+    "why": "'Give rise to' means cause."
+   },
+   {
+    "accept": [
+     "blur"
+    ],
+    "why": "You blur a line when you make it less clear."
+   },
+   {
+    "accept": [
+     "far"
+    ],
+    "why": "'Far outweigh' is the natural combination."
+   },
+   {
+    "accept": [
+     "attributed"
+    ],
+    "why": "Be attributed to means be caused by."
+   },
+   {
+    "accept": [
+     "exacerbate"
+    ],
+    "why": "'Exacerbate' means make worse. 'Exaggerate' means describe as bigger than it is."
+   },
+   {
+    "accept": [
+     "deterrent"
+    ],
+    "why": "A deterrent discourages people from doing something."
+   },
+   {
+    "accept": [
+     "into"
+    ],
+    "why": "The phrase is 'take into account'."
+   },
+   {
+    "accept": [
+     "strain"
+    ],
+    "why": "'Place a strain on' is the fixed phrase."
+   },
+   {
+    "accept": [
+     "as"
+    ],
+    "why": "'Persuasive as this may sound' means although this may sound persuasive."
+   }
+  ]
  }
 }
